@@ -1,0 +1,19 @@
+### List all active credit packages
+GET http://localhost:3000/credits/packages
+
+### Get current user's credit balance
+GET http://localhost:3000/credits/balance/1
+### later it should be this one: GET http://localhost:3000/credits/balance/
+
+### Get user's credit transaction history
+GET http://localhost:3000/credits/transactions
+
+### Simulate payment of a credit package
+### later it should be this one: POST http://localhost:3000/credits/purchase/
+POST http://localhost:3000/credits/purchase/1
+
+content-type: application/json
+
+{
+
+}
